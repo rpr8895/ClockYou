@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">Clock You</string>
+    <string name="app_name">Clock You</string>
     <!-- Navigation -->
     <string name="clock">Clock</string>
     <string name="alarm">Alarm</string>
