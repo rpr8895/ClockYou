@@ -145,7 +145,7 @@
     <string name="blue">Azul</string>
     <string name="cancel">Cancelar</string>
     <string name="show_clock_bottom_tab">Alternar elementos</string>
-    <string name="altname">Reloj</string>
+    <string name="altname">Rellotge</string>
     <string name="export">Exportar alarmas</string>
     <string name="exportdesc">Hacer copia de seguridad de las alarmas en un archivo JSON</string>
     <string name="upcoming_alarm">Próxima alarma</string>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Clock You</string>
+    <string name="app_name">Rellotge</string>
     <!-- Navigation -->
     <string name="clock">Clock</string>
     <string name="alarm">Alarm</string>
@@ -62,7 +62,7 @@
     <string name="blue">Blue</string>
     <string name="cancel">Cancel</string>
     <string name="show_clock_bottom_tab">Toggle items</string>
-    <string name="altname">Clock</string>
+    <string name="altname">Rellotge</string>
     <string name="export">Export alarms</string>
     <string name="exportdesc">Backup alarms to a JSON file</string>
     <string name="upcoming_alarm">Upcoming alarm</string>
